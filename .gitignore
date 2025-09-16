@@ -139,6 +139,16 @@ dist-ssr
 *.sln
 *.sw?
 
+# IDE and Editor specific files
+# PromptX configuration files
+.promptx/
+
+# Qoder IDE configuration files
+.qoder/
+
+# Cursor IDE
+.cursor/
+
 # System Files
 .DS_Store
 Thumbs.db

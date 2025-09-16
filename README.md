@@ -11,6 +11,7 @@ ConvertLinkPro 是一个基于Vue3 + TypeScript + Element Plus + Tailwind CSS的
 **重要提醒：绝对不要将包含真实密码的环境变量文件提交到Git仓库！**
 
 1. **复制模板文件**：
+
    ```bash
    cp .env.development.template .env.development
    cp .env.production.template .env.production
@@ -39,6 +40,7 @@ ConvertLinkPro 是一个基于Vue3 + TypeScript + Element Plus + Tailwind CSS的
 ## 技术栈
 
 ### 前端
+
 - **Vue 3.5** - 使用Composition API
 - **TypeScript 5.8** - 全量类型支持
 - **Element Plus 2.11** - Vue3 UI组件库
@@ -48,6 +50,7 @@ ConvertLinkPro 是一个基于Vue3 + TypeScript + Element Plus + Tailwind CSS的
 - **Vue Router 4.5** - 路由管理
 
 ### 后端
+
 - **Vercel Serverless Functions** - 无服务器架构
 - **PostgreSQL** - 关系型数据库
 - **TypeScript** - 后端类型支持
@@ -57,7 +60,7 @@ ConvertLinkPro 是一个基于Vue3 + TypeScript + Element Plus + Tailwind CSS的
 ### 核心表结构
 
 1. **projects** - 项目表
-2. **sub_projects** - 子项目表  
+2. **sub_projects** - 子项目表
 3. **content_types** - 内容类型定义表
 4. **sub_project_contents** - 子项目内容表
 5. **text_commands** - 文字口令表
@@ -67,6 +70,7 @@ ConvertLinkPro 是一个基于Vue3 + TypeScript + Element Plus + Tailwind CSS的
 ## API 接口
 
 ### 基础URL
+
 - 开发环境: `http://localhost:3000/api`
 - 生产环境: `https://your-domain.vercel.app/api`
 
@@ -86,6 +90,7 @@ ConvertLinkPro 是一个基于Vue3 + TypeScript + Element Plus + Tailwind CSS的
 ### 项目管理 API
 
 #### 获取项目列表
+
 ```
 GET /api/projects
 Query Parameters:
@@ -107,6 +112,7 @@ Response:
 ```
 
 #### 创建项目
+
 ```
 POST /api/projects
 Body:
@@ -117,11 +123,13 @@ Body:
 ```
 
 #### 获取单个项目
+
 ```
 GET /api/projects/{id}
 ```
 
 #### 更新项目
+
 ```
 PUT /api/projects/{id}
 Body:
@@ -132,6 +140,7 @@ Body:
 ```
 
 #### 删除项目
+
 ```
 DELETE /api/projects/{id}
 ```
@@ -139,6 +148,7 @@ DELETE /api/projects/{id}
 ### 子项目管理 API
 
 #### 获取子项目列表
+
 ```
 GET /api/sub-projects
 Query Parameters:
@@ -149,11 +159,13 @@ Query Parameters:
 ```
 
 #### 根据项目ID获取子项目
+
 ```
 GET /api/sub-projects/by-project/{projectId}
 ```
 
 #### 创建子项目
+
 ```
 POST /api/sub-projects
 Body:
@@ -166,11 +178,13 @@ Body:
 ```
 
 #### 获取单个子项目
+
 ```
 GET /api/sub-projects/{id}
 ```
 
 #### 更新子项目
+
 ```
 PUT /api/sub-projects/{id}
 Body:
@@ -182,6 +196,7 @@ Body:
 ```
 
 #### 删除子项目
+
 ```
 DELETE /api/sub-projects/{id}
 ```
@@ -189,11 +204,13 @@ DELETE /api/sub-projects/{id}
 ### 内容类型管理 API
 
 #### 获取所有内容类型
+
 ```
 GET /api/content-types
 ```
 
 #### 创建内容类型
+
 ```
 POST /api/content-types
 Body:
@@ -206,16 +223,19 @@ Body:
 ```
 
 #### 获取单个内容类型
+
 ```
 GET /api/content-types/{id}
 ```
 
 #### 更新内容类型（仅限非系统类型）
+
 ```
 PUT /api/content-types/{id}
 ```
 
 #### 删除内容类型（仅限非系统类型且未被使用）
+
 ```
 DELETE /api/content-types/{id}
 ```
@@ -223,6 +243,7 @@ DELETE /api/content-types/{id}
 ### 内容管理 API
 
 #### 获取内容列表
+
 ```
 GET /api/contents
 Query Parameters:
@@ -235,6 +256,7 @@ Query Parameters:
 ```
 
 #### 创建内容
+
 ```
 POST /api/contents
 Body:
@@ -247,11 +269,13 @@ Body:
 ```
 
 #### 获取单个内容
+
 ```
 GET /api/contents/{id}
 ```
 
 #### 更新内容
+
 ```
 PUT /api/contents/{id}
 Body:
@@ -262,6 +286,7 @@ Body:
 ```
 
 #### 删除内容
+
 ```
 DELETE /api/contents/{id}
 ```
@@ -269,6 +294,7 @@ DELETE /api/contents/{id}
 ### 文字口令管理 API
 
 #### 获取口令列表
+
 ```
 GET /api/text-commands
 Query Parameters:
@@ -280,6 +306,7 @@ Query Parameters:
 ```
 
 #### 创建口令
+
 ```
 POST /api/text-commands
 Body:
@@ -291,11 +318,13 @@ Body:
 ```
 
 #### 获取单个口令
+
 ```
 GET /api/text-commands/{id}
 ```
 
 #### 更新口令
+
 ```
 PUT /api/text-commands/{id}
 Body:
@@ -306,6 +335,7 @@ Body:
 ```
 
 #### 删除口令
+
 ```
 DELETE /api/text-commands/{id}
 ```
@@ -334,28 +364,33 @@ NODE_ENV=production
 ### 本地开发环境搭建
 
 1. 克隆项目
+
 ```bash
 git clone <repository-url>
 cd ConvertLinkPro
 ```
 
 2. 安装依赖
+
 ```bash
 npm install
 ```
 
 3. 配置环境变量
+
 ```bash
 cp .env.example .env
 # 编辑 .env 文件，填入正确的数据库连接信息
 ```
 
 4. 初始化数据库
+
 ```bash
 # 在PostgreSQL中执行 database-schema.sql
 ```
 
 5. 启动开发服务器
+
 ```bash
 npm run dev
 ```
@@ -386,6 +421,7 @@ npm run dev
 ## 特性
 
 ### 核心功能
+
 - ✅ 项目管理（CRUD）
 - ✅ 子项目管理（CRUD + 排序）
 - ✅ 动态内容类型配置
@@ -395,6 +431,7 @@ npm run dev
 - ✅ TypeScript全量类型支持
 
 ### 技术特性
+
 - ✅ Serverless架构
 - ✅ 数据库连接池优化
 - ✅ 统一错误处理

@@ -4,6 +4,38 @@
 
 ConvertLinkPro 是一个基于Vue3 + TypeScript + Element Plus + Tailwind CSS的CPS推广项目内容管理系统，采用Vercel Serverless架构，使用PostgreSQL数据库。
 
+## ⚠️ 安全配置重要说明
+
+### 环境变量配置
+
+**重要提醒：绝对不要将包含真实密码的环境变量文件提交到Git仓库！**
+
+1. **复制模板文件**：
+   ```bash
+   cp .env.development.template .env.development
+   cp .env.production.template .env.production
+   ```
+
+2. **配置真实环境变量**：
+   - 编辑 `.env.development` 填入本地开发环境的真实数据库连接信息
+   - 编辑 `.env.production` 填入生产环境的真实配置
+
+3. **验证 .gitignore**：
+   确保以下文件已被忽略：
+   ```
+   .env
+   .env.local
+   .env.development
+   .env.production
+   ```
+
+### 数据库密码安全
+
+- 使用强密码（建议包含字母、数字、特殊字符）
+- 定期更换数据库密码
+- 不同环境使用不同的数据库账户和密码
+- 生产环境建议使用环境变量注入而非文件配置
+
 ## 技术栈
 
 ### 前端

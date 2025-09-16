@@ -1,0 +1,204 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 自定义样式 */
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    font-size: 14px;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', '微软雅黑', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  /* 移动端适配 */
+  .container-mobile {
+    @apply px-4 py-2;
+  }
+
+  .container-tablet {
+    @apply px-6 py-4;
+  }
+
+  .container-desktop {
+    @apply px-8 py-6;
+  }
+
+  /* 卡片样式 */
+  .card-hover {
+    @apply transition-all duration-300 ease-in-out hover:shadow-lg hover:-translate-y-1;
+  }
+
+  /* 状态颜色 */
+  .status-normal {
+    @apply text-success;
+  }
+
+  .status-caution {
+    @apply text-warning;
+  }
+
+  .status-warning {
+    @apply text-danger;
+  }
+
+  .status-expired {
+    @apply text-danger;
+  }
+
+  /* 文本截断 */
+  .line-clamp-1 {
+    @apply overflow-hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+  }
+
+  .line-clamp-2 {
+    @apply overflow-hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+
+  .line-clamp-3 {
+    @apply overflow-hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+  }
+
+  /* 移动端专用样式 */
+  .mobile-header {
+    @apply h-14 px-4 flex items-center justify-between;
+  }
+
+  .mobile-title {
+    @apply text-lg font-semibold truncate;
+  }
+
+  .mobile-button {
+    @apply px-3 py-2 text-sm;
+  }
+
+  .mobile-card {
+    @apply p-4 rounded-lg shadow-sm border border-gray-200;
+  }
+
+  .mobile-grid {
+    @apply grid grid-cols-1 gap-4;
+  }
+
+  .tablet-grid {
+    @apply md:grid-cols-2 md:gap-6;
+  }
+
+  .desktop-grid {
+    @apply lg:grid-cols-3 lg:gap-8;
+  }
+
+  /* 响应式表格 */
+  .responsive-table {
+    @apply hidden md:table;
+  }
+
+  .mobile-list {
+    @apply block md:hidden space-y-3;
+  }
+
+  .mobile-list-item {
+    @apply bg-white border border-gray-200 rounded-lg p-4;
+  }
+
+  /* 响应式表单 */
+  .form-responsive {
+    @apply space-y-4;
+  }
+
+  .form-responsive .el-form-item {
+    @apply mb-4;
+  }
+
+  @media (max-width: 768px) {
+    .form-responsive .el-form-item__label {
+      @apply mb-2 text-sm font-medium text-gray-700;
+      width: 100% !important;
+      text-align: left !important;
+    }
+
+    .form-responsive .el-form-item__content {
+      margin-left: 0 !important;
+    }
+  }
+
+  /* 移动端导航 */
+  .mobile-nav {
+    @apply flex items-center space-x-2 overflow-x-auto pb-2;
+  }
+
+  .mobile-nav-item {
+    @apply flex-shrink-0 px-3 py-2 text-sm font-medium rounded-lg;
+  }
+
+  /* 移动端操作菜单 */
+  .mobile-actions {
+    @apply flex items-center space-x-2;
+  }
+
+  .mobile-actions .el-button {
+    @apply text-xs px-2 py-1;
+  }
+
+  /* 移动端搜索框 */
+  .mobile-search {
+    @apply w-full mb-4;
+  }
+
+  /* 移动端状态标签 */
+  .mobile-tag {
+    @apply text-xs px-2 py-1;
+  }
+}
+
+@layer utilities {
+  /* 响应式工具类 */
+  .container-responsive {
+    @apply container-mobile md:container-tablet lg:container-desktop;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  /* 隐藏滚动条 */
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* 安全区域适配 */
+  .safe-area-top {
+    padding-top: env(safe-area-inset-top);
+  }
+
+  .safe-area-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  /* 触摸优化 */
+  .touch-target {
+    @apply min-h-11 min-w-11 flex items-center justify-center;
+  }
+}

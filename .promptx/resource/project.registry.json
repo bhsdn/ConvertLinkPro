@@ -4,8 +4,8 @@
   "metadata": {
     "version": "2.0.0",
     "description": "project 级资源注册表",
-    "createdAt": "2025-09-16T10:25:02.528Z",
-    "updatedAt": "2025-09-16T10:25:02.532Z",
+    "createdAt": "2025-09-16T15:24:53.314Z",
+    "updatedAt": "2025-09-16T15:24:53.562Z",
     "resourceCount": 3
   },
   "resources": [
@@ -17,9 +17,9 @@
       "description": "执行模式，定义具体的行为模式",
       "reference": "@project://.promptx/resource/role/fullstack-dev/execution/fullstack-workflow.execution.md",
       "metadata": {
-        "createdAt": "2025-09-16T10:25:02.531Z",
-        "updatedAt": "2025-09-16T10:25:02.531Z",
-        "scannedAt": "2025-09-16T10:25:02.531Z",
+        "createdAt": "2025-09-16T15:24:53.412Z",
+        "updatedAt": "2025-09-16T15:24:53.412Z",
+        "scannedAt": "2025-09-16T15:24:53.412Z",
         "path": "role/fullstack-dev/execution/fullstack-workflow.execution.md"
       }
     },
@@ -31,9 +31,9 @@
       "description": "专业角色，提供特定领域的专业能力",
       "reference": "@project://.promptx/resource/role/fullstack-dev/fullstack-dev.role.md",
       "metadata": {
-        "createdAt": "2025-09-16T10:25:02.531Z",
-        "updatedAt": "2025-09-16T10:25:02.531Z",
-        "scannedAt": "2025-09-16T10:25:02.531Z",
+        "createdAt": "2025-09-16T15:24:53.482Z",
+        "updatedAt": "2025-09-16T15:24:53.482Z",
+        "scannedAt": "2025-09-16T15:24:53.482Z",
         "path": "role/fullstack-dev/fullstack-dev.role.md"
       }
     },
@@ -45,9 +45,9 @@
       "description": "思维模式，指导AI的思考方式",
       "reference": "@project://.promptx/resource/role/fullstack-dev/thought/fullstack-thinking.thought.md",
       "metadata": {
-        "createdAt": "2025-09-16T10:25:02.532Z",
-        "updatedAt": "2025-09-16T10:25:02.532Z",
-        "scannedAt": "2025-09-16T10:25:02.532Z",
+        "createdAt": "2025-09-16T15:24:53.562Z",
+        "updatedAt": "2025-09-16T15:24:53.562Z",
+        "scannedAt": "2025-09-16T15:24:53.561Z",
         "path": "role/fullstack-dev/thought/fullstack-thinking.thought.md"
       }
     }

@@ -1,0 +1,66 @@
+{
+  "version": "2.0.0",
+  "source": "project",
+  "metadata": {
+    "version": "2.0.0",
+    "description": "project 级资源注册表",
+    "createdAt": "2025-09-16T10:25:02.528Z",
+    "updatedAt": "2025-09-16T10:25:02.532Z",
+    "resourceCount": 3
+  },
+  "resources": [
+    {
+      "id": "fullstack-workflow",
+      "source": "project",
+      "protocol": "execution",
+      "name": "Fullstack Workflow 执行模式",
+      "description": "执行模式，定义具体的行为模式",
+      "reference": "@project://.promptx/resource/role/fullstack-dev/execution/fullstack-workflow.execution.md",
+      "metadata": {
+        "createdAt": "2025-09-16T10:25:02.531Z",
+        "updatedAt": "2025-09-16T10:25:02.531Z",
+        "scannedAt": "2025-09-16T10:25:02.531Z",
+        "path": "role/fullstack-dev/execution/fullstack-workflow.execution.md"
+      }
+    },
+    {
+      "id": "fullstack-dev",
+      "source": "project",
+      "protocol": "role",
+      "name": "Fullstack Dev 角色",
+      "description": "专业角色，提供特定领域的专业能力",
+      "reference": "@project://.promptx/resource/role/fullstack-dev/fullstack-dev.role.md",
+      "metadata": {
+        "createdAt": "2025-09-16T10:25:02.531Z",
+        "updatedAt": "2025-09-16T10:25:02.531Z",
+        "scannedAt": "2025-09-16T10:25:02.531Z",
+        "path": "role/fullstack-dev/fullstack-dev.role.md"
+      }
+    },
+    {
+      "id": "fullstack-thinking",
+      "source": "project",
+      "protocol": "thought",
+      "name": "Fullstack Thinking 思维模式",
+      "description": "思维模式，指导AI的思考方式",
+      "reference": "@project://.promptx/resource/role/fullstack-dev/thought/fullstack-thinking.thought.md",
+      "metadata": {
+        "createdAt": "2025-09-16T10:25:02.532Z",
+        "updatedAt": "2025-09-16T10:25:02.532Z",
+        "scannedAt": "2025-09-16T10:25:02.532Z",
+        "path": "role/fullstack-dev/thought/fullstack-thinking.thought.md"
+      }
+    }
+  ],
+  "stats": {
+    "totalResources": 3,
+    "byProtocol": {
+      "execution": 1,
+      "role": 1,
+      "thought": 1
+    },
+    "bySource": {
+      "project": 3
+    }
+  }
+}
